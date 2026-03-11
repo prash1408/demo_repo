@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<!-- <meta name="google-site-verification" content="google3af8324b3b490f41.ht-ml" /> -->
+<meta name="google-site-verification" content="wAf1V77EE1wWLD9im-_0YZ54pW20JRV7dPqRLerYUsc" />
+<title>My First Website</title>
+
+<style>
+body{
+font-family: Arial;
+background: #f2f2f2;
+text-align:center;
+margin:0;
+}
+
+header{
+background:#0077ff;
+color:white;
+padding:20px;
+}
+
+.container{
+padding:40px;
+}
+
+button{
+padding:10px 20px;
+background:#0077ff;
+color:white;
+border:none;
+border-radius:5px;
+cursor:pointer;
+}
+
+button:hover{
+background:#0055cc;
+}
+</style>
+
+</head>
+
+<body>
+
+<header>
+<h1>Welcome to My First Website 🚀</h1>
+<p>Published using Netlify</p>
+</header>
+
+<div class="container">
+
+<h2>Hello, I am a Web Developer</h2>
+
+<p>This is my first website hosted online.</p>
+
+<button onclick="showMessage()">Click Me</button>
+
+<p id="msg"></p>
+
+</div>
+
+<script>
+function showMessage(){
+document.getElementById("msg").innerHTML =
+"🎉 Congratulations! Your website is working.";
+}
+</script>
+
+</body>
+</html>
